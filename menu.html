@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse the nine BAKE BYTE menu categories. Product details, prices, and quantities are discussed directly with the owner.">
+    <meta name="theme-color" content="#fcf9f3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="BAKE BYTE">
+    <meta property="og:title" content="Our Menu | BAKE BYTE">
+    <meta property="og:description" content="Browse the BAKE BYTE menu categories. Ask the owner directly about products, customization, price, and quantity.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/branding/logo-placeholder.svg">
+    <title>Our Menu | BAKE BYTE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="js/config.js" defer></script>
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/menu-data.js" defer></script>
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <bake-loading-screen aria-hidden="true"></bake-loading-screen>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <bake-site-header active="menu"></bake-site-header>
+
+    <main id="main-content">
+      <section class="menu-intro section-wrap" aria-labelledby="menu-title">
+        <p class="eyebrow">The BAKE BYTE menu</p>
+        <h1 id="menu-title">Our menu categories</h1>
+        <p>Explore the categories below. Product names, descriptions, and photographs will be added when the approved menu and image files are supplied.</p>
+        <p class="menu-intro__note">Prices and quantities are discussed directly with the owner. Please place orders at least 24 hours in advance.</p>
+      </section>
+
+      <nav class="menu-category-nav" aria-label="Menu categories">
+        <div class="section-wrap menu-category-nav__inner" id="menu-category-links"></div>
+      </nav>
+
+      <div class="section-wrap menu-category-list" id="menu-category-list" aria-live="polite"></div>
+
+      <section class="section menu-inquiry-band" aria-labelledby="menu-inquiry-title">
+        <div class="section-wrap menu-inquiry-band__inner">
+          <div>
+            <p class="eyebrow eyebrow--light">Ask about the menu</p>
+            <h2 id="menu-inquiry-title">Looking for something specific?</h2>
+            <p>Contact BAKE BYTE to discuss available options, customization, price, and quantity.</p>
+          </div>
+          <a class="button button--light" data-whatsapp-link data-message="Hello BAKE BYTE, I would like to ask about the menu." target="_blank" rel="noopener noreferrer">Ask on WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <bake-site-footer></bake-site-footer>
+    <bake-floating-actions></bake-floating-actions>
+  </body>
+</html>

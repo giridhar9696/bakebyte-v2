@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" role="img" aria-labelledby="title desc">
+  <title id="title">Bakery photo placeholder</title>
+  <desc id="desc">A labelled placeholder to replace with an approved BAKE BYTE photograph.</desc>
+  <rect width="800" height="960" fill="#f0eee8"/>
+  <rect x="36" y="36" width="728" height="888" rx="8" fill="#fcf9f3" stroke="#dbc1bd" stroke-width="2" stroke-dasharray="10 9"/>
+  <circle cx="400" cy="402" r="92" fill="#f6f3ed" stroke="#a44a3f" stroke-width="3"/>
+  <path d="M352 442l39-43 30 29 26-27 34 41" fill="none" stroke="#85332a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="373" cy="374" r="10" fill="#dda15e"/>
+  <text x="400" y="570" text-anchor="middle" fill="#4a2e28" font-family="Georgia, serif" font-size="34">Photo placeholder</text>
+  <text x="400" y="614" text-anchor="middle" fill="#554240" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">APPROVED IMAGE NOT SUPPLIED</text>
+  <path d="M268 662h264" stroke="#dbc1bd" stroke-width="2"/>
+  <text x="400" y="704" text-anchor="middle" fill="#85332a" font-family="Arial, sans-serif" font-size="16" letter-spacing="1">BAKE BYTE · IMAGE TO COME</text>
+</svg>

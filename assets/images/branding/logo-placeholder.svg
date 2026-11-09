@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-labelledby="title desc">
+  <title id="title">BAKE BYTE logo placeholder</title>
+  <desc id="desc">Text placeholder for the BAKE BYTE logo, to be replaced by the approved logo asset.</desc>
+  <rect x="1" y="1" width="298" height="70" rx="4" fill="#fcf9f3" stroke="#dbc1bd" stroke-dasharray="5 4"/>
+  <text x="150" y="32" text-anchor="middle" fill="#4a2e28" font-family="Georgia, serif" font-size="20" letter-spacing="2">BAKE BYTE</text>
+  <text x="150" y="53" text-anchor="middle" fill="#85332a" font-family="Arial, sans-serif" font-size="9" letter-spacing="2">LOGO PLACEHOLDER</text>
+</svg>

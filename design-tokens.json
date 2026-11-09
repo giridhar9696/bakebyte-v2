@@ -1,0 +1,50 @@
+{
+  "name": "BAKE BYTE — Artisanal Warmth",
+  "source": "Supplied Artisanal Warmth design guide and Stitch reference screens",
+  "colors": {
+    "canvas": "#fcf9f3",
+    "surface": "#f6f3ed",
+    "surfaceRaised": "#ffffff",
+    "surfaceMuted": "#f0eee8",
+    "surfaceDeep": "#ebe8e2",
+    "text": "#1c1c18",
+    "textMuted": "#554240",
+    "cocoa": "#4a2e28",
+    "terracotta": "#a44a3f",
+    "terracottaDeep": "#85332a",
+    "honey": "#dda15e",
+    "outline": "#dbc1bd"
+  },
+  "typography": {
+    "heading": {
+      "family": "Playfair Display",
+      "fallback": "Georgia, serif"
+    },
+    "body": {
+      "family": "Plus Jakarta Sans",
+      "fallback": "Arial, sans-serif"
+    }
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.75rem",
+    "xl": "3rem",
+    "pageGutter": "clamp(1rem, 5vw, 3rem)",
+    "pageMax": "80rem"
+  },
+  "shape": {
+    "control": "0.25rem",
+    "card": "0.5rem",
+    "media": "0.5rem",
+    "pill": "9999px"
+  },
+  "shadow": {
+    "soft": "0 12px 32px -4px rgba(74, 46, 40, 0.08)"
+  },
+  "breakpoints": {
+    "tablet": "48rem",
+    "desktop": "64rem"
+  }
+}
