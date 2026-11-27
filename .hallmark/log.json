@@ -1,0 +1,10 @@
+[
+  {
+    "mode": "redesign", "depth": "full", "scope": "site", "theme": "brand", "shape": "cake portfolio",
+    "hero": "photo stage", "nav": "logo and inline links", "footer": "contact bar",
+    "signature": "Original supplied logo assembles in three layers",
+    "imagery": "Five original BAKE BYTE Instagram Reel thumbnails and generated process illustrations",
+    "sections": ["hero", "featured cake designs", "cake inquiry call to action"],
+    "waived": ["8: user requested three homepage sections", "83: gallery of user's own cake work"]
+  }
+]

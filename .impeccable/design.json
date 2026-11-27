@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T07:32:17.955Z",
+  "title": "Design System: BAKE BYTE",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.00263 106.45)",
+          "oklch(26.43% 0.00263 106.45)",
+          "oklch(37.86% 0.00263 106.45)",
+          "oklch(49.29% 0.00263 106.45)",
+          "oklch(60.71% 0.00263 106.45)",
+          "oklch(72.14% 0.00263 106.45)",
+          "oklch(83.57% 0.00263 106.45)",
+          "oklch(95% 0.00263 106.45)"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Paper 2",
+        "tonalRamp": [
+          "oklch(15% 0.01109 89.72)",
+          "oklch(26.43% 0.01109 89.72)",
+          "oklch(37.86% 0.01109 89.72)",
+          "oklch(49.29% 0.01109 89.72)",
+          "oklch(60.71% 0.01109 89.72)",
+          "oklch(72.14% 0.01109 89.72)",
+          "oklch(83.57% 0.01109 89.72)",
+          "oklch(95% 0.01109 89.72)"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Paper 3",
+        "tonalRamp": [
+          "oklch(15% 0.01728 84.59)",
+          "oklch(26.43% 0.01728 84.59)",
+          "oklch(37.86% 0.01728 84.59)",
+          "oklch(49.29% 0.01728 84.59)",
+          "oklch(60.71% 0.01728 84.59)",
+          "oklch(72.14% 0.01728 84.59)",
+          "oklch(83.57% 0.01728 84.59)",
+          "oklch(95% 0.01728 84.59)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.05131 47.22)",
+          "oklch(26.43% 0.05131 47.22)",
+          "oklch(37.86% 0.05131 47.22)",
+          "oklch(49.29% 0.05131 47.22)",
+          "oklch(60.71% 0.05131 47.22)",
+          "oklch(72.14% 0.05131 47.22)",
+          "oklch(83.57% 0.05131 47.22)",
+          "oklch(95% 0.05131 47.22)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "tonalRamp": [
+          "oklch(15% 0.04321 48.57)",
+          "oklch(26.43% 0.04321 48.57)",
+          "oklch(37.86% 0.04321 48.57)",
+          "oklch(49.29% 0.04321 48.57)",
+          "oklch(60.71% 0.04321 48.57)",
+          "oklch(72.14% 0.04321 48.57)",
+          "oklch(83.57% 0.04321 48.57)",
+          "oklch(95% 0.04321 48.57)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.02072 59.17)",
+          "oklch(26.43% 0.02072 59.17)",
+          "oklch(37.86% 0.02072 59.17)",
+          "oklch(49.29% 0.02072 59.17)",
+          "oklch(60.71% 0.02072 59.17)",
+          "oklch(72.14% 0.02072 59.17)",
+          "oklch(83.57% 0.02072 59.17)",
+          "oklch(95% 0.02072 59.17)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "tonalRamp": [
+          "oklch(15% 0.01915 75.30)",
+          "oklch(26.43% 0.01915 75.30)",
+          "oklch(37.86% 0.01915 75.30)",
+          "oklch(49.29% 0.01915 75.30)",
+          "oklch(60.71% 0.01915 75.30)",
+          "oklch(72.14% 0.01915 75.30)",
+          "oklch(83.57% 0.01915 75.30)",
+          "oklch(95% 0.01915 75.30)"
+        ]
+      },
+      "field-edge": {
+        "role": "neutral",
+        "displayName": "Field Edge",
+        "tonalRamp": [
+          "oklch(15% 0.03383 68.70)",
+          "oklch(26.43% 0.03383 68.70)",
+          "oklch(37.86% 0.03383 68.70)",
+          "oklch(49.29% 0.03383 68.70)",
+          "oklch(60.71% 0.03383 68.70)",
+          "oklch(72.14% 0.03383 68.70)",
+          "oklch(83.57% 0.03383 68.70)",
+          "oklch(95% 0.03383 68.70)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.16663 77.04)",
+          "oklch(26.43% 0.16663 77.04)",
+          "oklch(37.86% 0.16663 77.04)",
+          "oklch(49.29% 0.16663 77.04)",
+          "oklch(60.71% 0.16663 77.04)",
+          "oklch(72.14% 0.16663 77.04)",
+          "oklch(83.57% 0.16663 77.04)",
+          "oklch(95% 0.16663 77.04)"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Accent Ink",
+        "tonalRamp": [
+          "oklch(15% 0.04365 55.24)",
+          "oklch(26.43% 0.04365 55.24)",
+          "oklch(37.86% 0.04365 55.24)",
+          "oklch(49.29% 0.04365 55.24)",
+          "oklch(60.71% 0.04365 55.24)",
+          "oklch(72.14% 0.04365 55.24)",
+          "oklch(83.57% 0.04365 55.24)",
+          "oklch(95% 0.04365 55.24)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(15% 0.12672 61.21)",
+          "oklch(26.43% 0.12672 61.21)",
+          "oklch(37.86% 0.12672 61.21)",
+          "oklch(49.29% 0.12672 61.21)",
+          "oklch(60.71% 0.12672 61.21)",
+          "oklch(72.14% 0.12672 61.21)",
+          "oklch(83.57% 0.12672 61.21)",
+          "oklch(95% 0.12672 61.21)"
+        ]
+      },
+      "glass": {
+        "role": "secondary",
+        "displayName": "Glass",
+        "tonalRamp": [
+          "oklch(15% 0.01459 98.28)",
+          "oklch(26.43% 0.01459 98.28)",
+          "oklch(37.86% 0.01459 98.28)",
+          "oklch(49.29% 0.01459 98.28)",
+          "oklch(60.71% 0.01459 98.28)",
+          "oklch(72.14% 0.01459 98.28)",
+          "oklch(83.57% 0.01459 98.28)",
+          "oklch(95% 0.01459 98.28)"
+        ]
+      },
+      "glass-rule": {
+        "role": "secondary",
+        "displayName": "Glass Rule",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(26.43% 0.00000 89.88)",
+          "oklch(37.86% 0.00000 89.88)",
+          "oklch(49.29% 0.00000 89.88)",
+          "oklch(60.71% 0.00000 89.88)",
+          "oklch(72.14% 0.00000 89.88)",
+          "oklch(83.57% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "On Dark",
+        "tonalRamp": [
+          "oklch(15% 0.01949 87.51)",
+          "oklch(26.43% 0.01949 87.51)",
+          "oklch(37.86% 0.01949 87.51)",
+          "oklch(49.29% 0.01949 87.51)",
+          "oklch(60.71% 0.01949 87.51)",
+          "oklch(72.14% 0.01949 87.51)",
+          "oklch(83.57% 0.01949 87.51)",
+          "oklch(95% 0.01949 87.51)"
+        ]
+      },
+      "on-dark-muted": {
+        "role": "neutral",
+        "displayName": "On Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.04600 78.00)",
+          "oklch(26.43% 0.04600 78.00)",
+          "oklch(37.86% 0.04600 78.00)",
+          "oklch(49.29% 0.04600 78.00)",
+          "oklch(60.71% 0.04600 78.00)",
+          "oklch(72.14% 0.04600 78.00)",
+          "oklch(83.57% 0.04600 78.00)",
+          "oklch(95% 0.04600 78.00)"
+        ]
+      },
+      "dark-soft": {
+        "role": "neutral",
+        "displayName": "Dark Soft",
+        "tonalRamp": [
+          "oklch(15% 0.05713 51.34)",
+          "oklch(26.43% 0.05713 51.34)",
+          "oklch(37.86% 0.05713 51.34)",
+          "oklch(49.29% 0.05713 51.34)",
+          "oklch(60.71% 0.05713 51.34)",
+          "oklch(72.14% 0.05713 51.34)",
+          "oklch(83.57% 0.05713 51.34)",
+          "oklch(95% 0.05713 51.34)"
+        ]
+      },
+      "progress": {
+        "role": "secondary",
+        "displayName": "Progress",
+        "tonalRamp": [
+          "oklch(15% 0.09085 87.11)",
+          "oklch(26.43% 0.09085 87.11)",
+          "oklch(37.86% 0.09085 87.11)",
+          "oklch(49.29% 0.09085 87.11)",
+          "oklch(60.71% 0.09085 87.11)",
+          "oklch(72.14% 0.09085 87.11)",
+          "oklch(83.57% 0.09085 87.11)",
+          "oklch(95% 0.09085 87.11)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error",
+        "tonalRamp": [
+          "oklch(15% 0.19000 27.00)",
+          "oklch(26.43% 0.19000 27.00)",
+          "oklch(37.86% 0.19000 27.00)",
+          "oklch(49.29% 0.19000 27.00)",
+          "oklch(60.71% 0.19000 27.00)",
+          "oklch(72.14% 0.19000 27.00)",
+          "oklch(83.57% 0.19000 27.00)",
+          "oklch(95% 0.19000 27.00)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "hero-display": {
+        "displayName": "Homepage phi heading",
+        "purpose": "Responsive homepage cap computed from 16px × 1.618³; phone override applies."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-action",
+        "value": "0 8px 24px #21110724",
+        "purpose": "Homepage CTA button."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Control and image transitions."
+      },
+      {
+        "name": "control",
+        "value": "220ms",
+        "purpose": "Button background and active state."
+      },
+      {
+        "name": "gallery-hover",
+        "value": "500ms",
+        "purpose": "Cake image hover scale."
+      },
+      {
+        "name": "process-slide",
+        "value": "56px / 1s / power3.out",
+        "purpose": "Alternating photo/copy entrances."
+      },
+      {
+        "name": "smooth-wheel",
+        "value": "lerp 0.08",
+        "purpose": "Lenis scrolling outside reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "navigation-compress",
+        "value": "1000px"
+      },
+      {
+        "name": "inquiry-stack",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Golden primary action.",
+      "html": "<button class=\"ds-button\">Continue</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:1px solid var(--color-accent);border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-accent-ink);font:700 .875rem var(--font-body);text-decoration:none;cursor:pointer;transition:background-color 220ms var(--ease-out),transform 220ms var(--ease-out)}.ds-button:hover{background:var(--color-paper-3);border-color:var(--color-ink)}.ds-button:active{transform:translateY(1px)}.ds-button:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}.ds-button:disabled{opacity:.55;cursor:not-allowed}"
+    },
+    {
+      "name": "Quiet button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary inquiry action.",
+      "html": "<button class=\"ds-button ds-quiet\">Back</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:1px solid var(--color-accent);border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-accent-ink);font:700 .875rem var(--font-body);text-decoration:none;cursor:pointer;transition:background-color 220ms var(--ease-out),transform 220ms var(--ease-out)}.ds-button:hover{background:var(--color-paper-3);border-color:var(--color-ink)}.ds-button:active{transform:translateY(1px)}.ds-button:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}.ds-button:disabled{opacity:.55;cursor:not-allowed}.ds-quiet{background:transparent;border-color:var(--color-rule);color:var(--color-ink)}"
+    },
+    {
+      "name": "Glass button",
+      "kind": "button",
+      "refersTo": "button-glass",
+      "description": "Homepage photographic CTA action.",
+      "html": "<a class=\"ds-button ds-glass\" href=\"customization.html\">Customize your cake</a>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:1px solid var(--color-accent);border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-accent-ink);font:700 .875rem var(--font-body);text-decoration:none;cursor:pointer;transition:background-color 220ms var(--ease-out),transform 220ms var(--ease-out)}.ds-button:hover{background:var(--color-paper-3);border-color:var(--color-ink)}.ds-button:active{transform:translateY(1px)}.ds-button:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}.ds-button:disabled{opacity:.55;cursor:not-allowed}.ds-glass{background:var(--color-glass);border-color:var(--color-glass-rule);backdrop-filter:blur(12px);color:var(--color-ink);box-shadow:0 8px 24px #21110724}.ds-glass:hover{background:var(--color-accent)}"
+    },
+    {
+      "name": "Cake detail field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labeled required field with visible keyboard focus.",
+      "html": "<label class=\"ds-label\" for=\"ds-flavor\">Preferred flavor (required)</label><input id=\"ds-flavor\" class=\"ds-field\" placeholder=\"e.g. Chocolate\" required>",
+      "css": ".ds-label{display:block;font:.875rem var(--font-body);color:var(--color-ink);margin-bottom:8px}.ds-field{min-height:52px;padding:12px;border:1px solid var(--color-field-edge);border-radius:var(--radius-control);background:var(--color-paper);color:var(--color-ink);font:1rem var(--font-body)}.ds-field:hover{background:var(--color-paper-2)}.ds-field:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}.ds-field[aria-invalid=true]{border-color:var(--color-error)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Current-page gold underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Example navigation\"><a href=\"index.html\">Home</a><a href=\"cake-gallery.html\" aria-current=\"page\">Cake gallery</a></nav>",
+      "css": ".ds-nav{display:flex;gap:40px;background:var(--color-paper);color:var(--color-ink);font:.875rem var(--font-body)}.ds-nav a{padding-block:12px;text-decoration:none}.ds-nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--color-accent);text-decoration-thickness:3px;text-underline-offset:10px}.ds-nav a:hover{color:var(--color-focus)}.ds-nav a:focus-visible{outline:3px solid var(--color-focus);outline-offset:4px}"
+    },
+    {
+      "name": "Current inquiry step",
+      "kind": "custom",
+      "refersTo": "step-current",
+      "description": "Numbered current step; progress indicator rather than a filter chip.",
+      "html": "<div class=\"ds-step\" aria-current=\"step\"><span>1</span>Occasion</div>",
+      "css": ".ds-step{display:flex;align-items:center;gap:8px;color:var(--color-ink);font:700 .875rem var(--font-body)}.ds-step span{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--color-accent);border-radius:50%;background:var(--color-accent)}"
+    },
+    {
+      "name": "Review row",
+      "kind": "custom",
+      "description": "Readable final inquiry summary.",
+      "html": "<dl class=\"ds-review\"><div><dt>Servings</dt><dd>12</dd></div></dl>",
+      "css": ".ds-review{margin:0;background:var(--color-paper-2);font:1rem/1.55 var(--font-body);color:var(--color-ink)}.ds-review>div{display:grid;grid-template-columns:1fr 1.5fr;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--color-rule)}.ds-review dt{font-size:.875rem;color:var(--color-muted)}.ds-review dd{margin:0;overflow-wrap:anywhere}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Golden Pastry House",
+    "overview": "The owner's supplied golden pastry-house logo is the identity anchor. Porcelain surfaces, chocolate text and logo gold frame photographs of the owner's cakes. Playfair Display adds a personal celebration tone; Plus Jakarta Sans carries practical ordering details.\n\nThe original logo and approved storyboard supersede the previous terracotta guide. Shared navigation, type, controls and footer connect the pages, while each surface keeps its own composition. The guided inquiry's dark introduction and bright workspace belong to that surface, not a universal page template.",
+    "keyCharacteristics": [
+      "Original pastry-house logo with porcelain, chocolate and gold.",
+      "Serif celebration headings with readable sans-serif details.",
+      "Real cake imagery and clear owner contact.",
+      "Purposeful motion with static reduced-motion content."
+    ],
+    "rules": [
+      {
+        "name": "The Original Identity Rule",
+        "body": "Preserve the supplied logo and established porcelain, chocolate and gold palette when extending the site.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Brief Rule",
+        "body": "Keep ordering details and the final review in the body face, with explicit labels and wrapping values.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the owner's original logo, palette and established type pairing.",
+      "**Do** link real cake imagery to its exact Instagram source and label process art as illustrative.",
+      "**Do** retain pickup-only and at-least-24-hours guidance beside the inquiry.",
+      "**Do** keep WhatsApp explicit and describe preparation as an inquiry.",
+      "**Do** preserve visible focus, field errors and static reduced-motion content.",
+      "**Do** record shipping raster origins in `assets/image-provenance.json` or matching sidecars."
+    ],
+    "donts": [
+      "**Don't** require the guided inquiry composition on every page.",
+      "**Don't** turn the gallery's two posts into Reel claims.",
+      "**Don't** invent testimonials, fixed prices, delivery promises or ingredient guarantees.",
+      "**Don't** replace the owner's supplied logo with a recreation."
+    ]
+  }
+}
