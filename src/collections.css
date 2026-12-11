@@ -1,0 +1,7 @@
+.cake-collections{padding-top:72px;padding-bottom:96px}
+.collection-intro{max-width:720px}.collection-intro h2{font-size:clamp(32px,4vw,54px);margin:12px 0 20px}.collection-intro p{line-height:1.7}
+.collection-eyebrow{text-transform:uppercase;font-size:12px;letter-spacing:.16em;font-weight:700}
+.collection-nav{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 64px}.collection-nav a{display:flex;gap:14px;align-items:center;border:1px solid #d5c9bd;border-radius:30px;padding:12px 18px;text-decoration:none;text-transform:capitalize}.collection-nav a:hover{background:#ffb31a}.collection-nav span{font-size:11px;opacity:.6}
+.cake-collection{scroll-margin-top:130px;margin-top:64px}.collection-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:24px}.collection-heading h2{text-transform:capitalize;font-size:clamp(28px,3vw,40px)}.collection-heading p{font-size:13px;color:#745f52}
+.cake-collection ul{list-style:none;padding:0;margin:0}.cake-collection li button{width:100%;height:100%;border:0;background:transparent}.cake-collection li img{display:block;width:100%;height:100%}
+@media(max-width:600px){.cake-collections{padding-top:40px}.collection-heading{display:block}.collection-heading p{margin-top:10px}.collection-nav{margin-bottom:40px}.cake-collection{margin-top:44px}}
