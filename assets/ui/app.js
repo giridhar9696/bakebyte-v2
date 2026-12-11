@@ -12370,7 +12370,7 @@ function In({ items: e, tint: t = "#000000", duration: n = 1.1, spread: r = .6, 
 					lead: Fn(h),
 					spread: d,
 					radius: 6,
-					tintAtStart: +(n.mode === "closing"),
+					tintAtStart: 0,
 					tintAtEnd: 0,
 					duotone: "screen"
 				}), o = "", l < 1) return;
@@ -12397,10 +12397,10 @@ function In({ items: e, tint: t = "#000000", duration: n = 1.1, spread: r = .6, 
 				if (r?.clear(), r?.draw(s(n.index), l, c(l, -n.dir), i, {
 					...m,
 					tintAtStart: 0,
-					tintAtEnd: 1
+					tintAtEnd: 0
 				}), r?.draw(s(n.next), c(p, n.dir), p, i, {
 					...m,
-					tintAtStart: 1,
+					tintAtStart: 0,
 					tintAtEnd: 0
 				}), o = "", i < 1) return;
 				n.index = n.next, n.mode = "open";
@@ -12482,11 +12482,7 @@ function In({ items: e, tint: t = "#000000", duration: n = 1.1, spread: r = .6, 
 							alt: e.alt,
 							loading: "lazy",
 							decoding: "async",
-							className: `size-full object-cover grayscale transition-[filter,scale] duration-700 ${ae} group-hover:scale-[1.03] group-hover:grayscale-0 group-has-[:focus-visible]:grayscale-0`
-						}),
-						/* @__PURE__ */ (0, O.jsx)("span", {
-							"aria-hidden": "true",
-							className: `pointer-events-none absolute inset-0 bg-[var(--tint)] mix-blend-screen transition-opacity duration-700 ${ae} group-hover:opacity-0 group-has-[:focus-visible]:opacity-0`
+							className: `size-full object-cover transition-transform duration-700 ${ae} group-hover:scale-[1.03]`
 						}),
 						e.title && /* @__PURE__ */ (0, O.jsx)("span", {
 							className: "pointer-events-none absolute bottom-3 left-3 text-[13px] font-medium text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100",

@@ -264,7 +264,7 @@ const box = (el: HTMLElement): Rect => {
 const leadFor = (r: Rect): [number, number] => [r.x + r.w / 2 < window.innerWidth / 2 ? 1 : -1, r.y + r.h / 2 < window.innerHeight / 2 ? 1 : -1];
 
 /**
- * A grid of photos printed in one colour (black and white by default) that turn to colour on hover. Click
+ * A grid of full-colour photos. Click
  * one and it morphs from its place in the grid to fill the screen, its corners arriving on different beats.
  * Open, it's a carousel: the arrows, arrow keys or a swipe carry the next photo in as the last one bends
  * away. Close it (the button, a click, or Escape) and the photo on screen morphs back into its own slot.
@@ -402,10 +402,9 @@ export function MorphGallery({ items, tint = "#000000", duration = 1.1, spread =
         const home = el ? box(el) : fit(v.index);
         // The screen behind comes in with the photo and goes with it, eased, a little ahead of the far corner.
         if (backdrop.current) backdrop.current.style.opacity = String(easeInOut(clamp01(v.p / 0.8)));
-        // Out of the grid, the photo is in colour (it was under the pointer); on the way home it drains back to
-        // the grid's print, so it lands as the picture in the slot.
+        // Keep the photo in full colour throughout opening and closing.
         s?.clear();
-        s?.draw(picture(v.index), home, fit(v.index), v.p, { tint, lead: leadFor(home), spread, radius: 6, tintAtStart: v.mode === "closing" ? 1 : 0, tintAtEnd: 0, duotone: "screen" });
+        s?.draw(picture(v.index), home, fit(v.index), v.p, { tint, lead: leadFor(home), spread, radius: 6, tintAtStart: 0, tintAtEnd: 0, duotone: "screen" });
         still = "";
         if (t < 1) return;
         if (v.mode === "opening") {
@@ -428,8 +427,7 @@ export function MorphGallery({ items, tint = "#000000", duration = 1.1, spread =
       }
 
       // From one photo to the next: each travels a screen sideways, leading edge first and the trailing one
-      // catching up, so it bends as it goes. The one leaving drains to the grid's colour on its way out;
-      // the one arriving fills with colour as it lands.
+      // catching up, so it bends as it goes. Both photos stay in full colour.
       if (v.mode === "sliding") {
         const t = reduced ? 1 : clamp01((now - v.start) / (duration * 750));
         const vw = window.innerWidth;
@@ -438,8 +436,8 @@ export function MorphGallery({ items, tint = "#000000", duration = 1.1, spread =
         const inn = fit(v.next);
         const style = { tint, lead: [-v.dir, 0] as [number, number], spread: spread * 0.4, radius: 6, duotone: "screen" as const };
         s?.clear();
-        s?.draw(picture(v.index), out, away(out, -v.dir), t, { ...style, tintAtStart: 0, tintAtEnd: 1 });
-        s?.draw(picture(v.next), away(inn, v.dir), inn, t, { ...style, tintAtStart: 1, tintAtEnd: 0 });
+        s?.draw(picture(v.index), out, away(out, -v.dir), t, { ...style, tintAtStart: 0, tintAtEnd: 0 });
+        s?.draw(picture(v.next), away(inn, v.dir), inn, t, { ...style, tintAtStart: 0, tintAtEnd: 0 });
         still = "";
         if (t < 1) return;
         // The grid behind stays as it is; only the slot it'll go home to changes, when it does.
@@ -516,10 +514,8 @@ export function MorphGallery({ items, tint = "#000000", duration = 1.1, spread =
               alt={it.alt}
               loading="lazy"
               decoding="async"
-              className={`size-full object-cover grayscale transition-[filter,scale] duration-700 ${ease} group-hover:scale-[1.03] group-hover:grayscale-0 group-has-[:focus-visible]:grayscale-0`}
+              className={`size-full object-cover transition-transform duration-700 ${ease} group-hover:scale-[1.03]`}
             />
-            {/* The print colour, laid over the grey photo and lifted on hover. Black leaves it black and white. */}
-            <span aria-hidden="true" className={`pointer-events-none absolute inset-0 bg-[var(--tint)] mix-blend-screen transition-opacity duration-700 ${ease} group-hover:opacity-0 group-has-[:focus-visible]:opacity-0`} />
             {it.title && (
               <span className="pointer-events-none absolute bottom-3 left-3 text-[13px] font-medium text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                 {it.title}
